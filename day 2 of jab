@@ -1,0 +1,566 @@
+ Node.js, Angular, Express.js, React.js and MongoDB
+1. Introduction to Web Development Technologies
+Modern web applications usually contain three main parts:
+1.	Frontend – The user interface.
+2.	Backend – Handles application logic and requests.
+3.	Database – Stores application data.
+The five technologies have different responsibilities.
+Technology	Purpose	Type
+Node.js	Runs JavaScript outside the browser	Runtime
+Angular	Creates frontend applications	Framework
+Express.js	Creates backend servers and APIs	Backend framework
+React.js	Creates interactive user interfaces	UI library
+MongoDB	Stores application data	NoSQL database
+1.1 Node.js
+Node.js is an open-source JavaScript runtime environment.
+It allows developers to execute JavaScript outside a web browser.
+Main uses:
+•	Running JavaScript on the server.
+•	Creating backend applications.
+•	Handling HTTP requests.
+•	Managing files.
+•	Connecting to databases.
+•	Installing project dependencies using npm.
+Example:
+console.log("Hello, Node.js!");
+Save this code as app.js.
+Run it using:
+node app.js
+Output:
+Hello, Node.js!
+1.2 Angular
+Angular is a frontend web application framework developed by Google.
+It is mainly used to create structured and dynamic web applications.
+Main features:
+•	Components.
+•	Data binding.
+•	Routing.
+•	Services.
+•	Dependency injection.
+•	Form handling.
+•	TypeScript support.
+Example:
+export class AppComponent {
+  message = "Welcome to Angular!";
+}
+Angular displays this message through its component template.
+1.3 Express.js
+Express.js is a lightweight backend web framework that runs on Node.js.
+It helps developers create servers and APIs easily.
+Main features:
+•	Routing.
+•	Middleware.
+•	HTTP request handling.
+•	API development.
+•	Database integration.
+•	Error handling.
+Example:
+const express = require('express');
+
+const app = express();
+
+app.get('/', (req, res) => {
+    res.send("Welcome to Express.js!");
+});
+
+app.listen(3000, () => {
+    console.log("Server started on port 3000");
+});
+1.4 React.js
+React is a JavaScript library used to build interactive user interfaces.
+It was developed by Meta.
+Main features:
+•	Components.
+•	JSX.
+•	Props.
+•	State.
+•	Hooks.
+•	Virtual DOM.
+•	Reusable UI elements.
+Example:
+function App() {
+    return (
+        <h1>Welcome to React!</h1>
+    );
+}
+
+export default App;
+1.5 MongoDB
+MongoDB is a NoSQL document-oriented database.
+It stores data in flexible JSON-like documents called BSON documents.
+Main features:
+•	Document-based storage.
+•	Collections.
+•	Flexible schemas.
+•	Data indexing.
+•	Aggregation.
+•	Scalability.
+Example document:
+{
+    "name": "Prakash",
+    "department": "Computer Science",
+    "year": 2
+}
+2. Software Requirements
+Before installing the technologies, prepare the following software.
+Software	Purpose
+Windows 10/11	Operating system
+Visual Studio Code	Code editor
+Node.js	JavaScript runtime
+npm	Package manager
+MongoDB	Database
+Web Browser	Testing applications
+Install Visual Studio Code
+1.	Visit https://code.visualstudio.com/
+2.	Download Visual Studio Code for Windows.
+3.	Open the downloaded installer.
+4.	Accept the license agreement.
+5.	Select the installation options.
+6.	Complete the installation.
+7.	Open Visual Studio Code.
+Useful VS Code extensions:
+•	ES7+ React/Redux/React-Native snippets.
+•	Angular Language Service.
+•	Prettier.
+•	MongoDB for VS Code.
+3. Node.js Installation Procedure
+Prérequis et installation | The Claude Codex
+claude-codex.fr
+Step 1: Download Node.js
+1.	Open https://nodejs.org/
+2.	Select the LTS version.
+3.	Download the Windows Installer (.msi).
+Step 2: Install Node.js
+1.	Open the downloaded installer.
+2.	Click Next.
+3.	Accept the license agreement.
+4.	Select the destination folder.
+5.	Keep the default installation options.
+6.	Make sure the PATH option is enabled.
+7.	Click Install.
+8.	Click Finish.
+Step 3: Verify Node.js installation
+Open VS Code.
+Select:
+Terminal → New Terminal
+Execute:
+node -v
+This displays the installed Node.js version.
+Next, check npm:
+npm -v
+This displays the npm version.
+Step 4: Create a Node.js project
+Create a folder:
+mkdir NodeProject
+cd NodeProject
+Create a JavaScript file named app.js.
+Add the following code:
+console.log("Node.js Installation Successful");
+console.log("JavaScript is running using Node.js");
+Execute:
+node app.js
+Expected output:
+Node.js Installation Successful
+JavaScript is running using Node.js
+Node.js is successfully installed and working.
+4. Express.js Installation Procedure
+Choosing Between Express and Next.js: A Guide for Backend Development
+linkedin.com
+Express.js is installed inside a Node.js project using npm.
+Step 1: Create a backend folder
+mkdir ExpressProject
+cd ExpressProject
+Step 2: Initialize the project
+npm init -y
+This creates a package.json file.
+The file contains:
+•	Project name.
+•	Project version.
+•	Dependencies.
+•	Scripts.
+•	Other project information.
+Step 3: Install Express.js
+npm install express
+Step 4: Create server.js
+Open VS Code and create a file named server.js.
+Write:
+const express = require('express');
+
+const app = express();
+
+app.use(express.json());
+
+app.get('/', (req, res) => {
+    res.send("Express.js is working successfully!");
+});
+
+app.get('/about', (req, res) => {
+    res.send("This is the About page");
+});
+
+app.listen(3000, () => {
+    console.log("Express server running on port 3000");
+});
+Step 5: Start the server
+node server.js
+Output:
+Express server running on port 3000
+Step 6: Test the application
+Open your browser.
+Visit:
+http://localhost:3000
+Expected output:
+Express.js is working successfully!
+Test the second route:
+http://localhost:3000/about
+Expected output:
+This is the About page
+Express.js is successfully installed.
+Official documentation: https://expressjs.com/
+5. MongoDB Installation Procedure
+Introducing New Navigation For MongoDB Atlas And Cloud Manager | MongoDB
+mongodb.com
+MongoDB can be used through a cloud database or a local installation.
+For beginners, MongoDB Atlas is a convenient option.
+Method 1: MongoDB Atlas
+Step 1: Create an account
+1.	Open https://www.mongodb.com/atlas/database
+2.	Create an account.
+3.	Sign in.
+Step 2: Create a database cluster
+1.	Select Create.
+2.	Choose an available free-tier option if offered.
+3.	Select a cloud provider and region.
+4.	Create the cluster.
+Step 3: Create a database user
+1.	Open Database Access.
+2.	Add a new database user.
+3.	Enter a username.
+4.	Create a strong password.
+5.	Save the credentials securely.
+Step 4: Configure network access
+1.	Open Network Access.
+2.	Add your current IP address.
+3.	Save the configuration.
+Avoid allowing unrestricted public access unless there is a specific security requirement.
+Step 5: Connect MongoDB
+1.	Open your database cluster.
+2.	Select Connect.
+3.	Select Drivers.
+4.	Choose Node.js.
+5.	Copy the connection string.
+Example:
+mongodb+srv://username:password@cluster.mongodb.net/journal
+Replace the example credentials with your own.
+Method 2: Local MongoDB Installation
+1.	Visit https://www.mongodb.com/try/download/community
+2.	Select Windows.
+3.	Download the MSI installer.
+4.	Open the installer.
+5.	Select Complete installation.
+6.	Configure MongoDB as a Windows service.
+7.	Complete installation.
+8.	Install MongoDB Compass if required.
+MongoDB Compass provides a graphical interface for viewing databases and collections.
+Verify installation:
+mongod --version
+For MongoDB Shell:
+mongosh --version
+These commands work when the corresponding components are installed and available in PATH.
+6. React.js Installation Procedure
+React Apollo Basics for Beginners | daily.dev
+daily.dev
+React is used to develop frontend applications.
+A common modern setup uses Vite.
+Step 1: Create a React project
+Open VS Code terminal.
+Execute:
+npm create vite@latest my-react-app -- --template react
+Step 2: Navigate to the project folder
+cd my-react-app
+Step 3: Install dependencies
+npm install
+Step 4: Start the development server
+npm run dev
+The terminal displays a local development URL, usually:
+http://localhost:5173
+Open this address in your browser.
+The React starter page should appear.
+React Project Structure
+my-react-app/
+│
+├── node_modules/
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+└── vite.config.js
+Important files:
+•	App.jsx: Main React component.
+•	main.jsx: Entry point of the React application.
+•	App.css: Component styling.
+•	package.json: Project dependencies and scripts.
+Create a simple React application
+Open src/App.jsx.
+Replace the existing code with:
+function App() {
+    return (
+        <div>
+            <h1>Welcome to React</h1>
+            <p>React application is running successfully.</p>
+            <button>Click Me</button>
+        </div>
+    );
+}
+
+export default App;
+Save the file.
+Your browser automatically updates the page.
+React is successfully installed and working.
+Official documentation: https://react.dev/
+7. Angular Installation Procedure
+JavaScript Libraries — Boosting Productivity and Enhancing User Experience
+sencha.com
+Angular is a frontend framework used to develop large and structured web applications.
+Step 1: Install Angular CLI
+Open VS Code terminal.
+Execute:
+npm install -g @angular/cli
+Angular CLI means Angular Command Line Interface.
+It helps create, develop, test and build Angular projects.
+Step 2: Verify installation
+ng version
+If Angular information is displayed, installation is successful.
+Step 3: Create a new Angular project
+ng new my-angular-app
+Angular asks some configuration questions.
+For a beginner project, select the default options.
+Step 4: Navigate into the project
+cd my-angular-app
+Step 5: Run the Angular application
+ng serve --open
+The browser opens the Angular application.
+The usual local address is:
+http://localhost:4200
+Angular Project Structure
+my-angular-app/
+│
+├── node_modules/
+├── public/
+├── src/
+│   ├── app/
+│   ├── index.html
+│   ├── main.ts
+│   └── styles.css
+│
+├── angular.json
+├── package.json
+└── tsconfig.json
+Important files:
+•	src/app/: Application components.
+•	main.ts: Application entry point.
+•	angular.json: Project configuration.
+•	package.json: Dependencies and scripts.
+•	tsconfig.json: TypeScript configuration.
+Create a simple Angular application
+Open the main component file inside src/app/.
+Depending on the Angular version, it may be named app.ts or app.component.ts.
+For a modern standalone Angular component, use:
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-root',
+  standalone: true,
+  template: `
+    <h1>Welcome to Angular</h1>
+    <p>Angular application is running successfully.</p>
+  `
+})
+export class AppComponent {
+}
+Save the file and check the browser.
+Official documentation: https://angular.dev/
+8. How All Technologies Work Together
+Now let's understand how these technologies work together in a real-world application.
+Example: Journal Management System.
+Application requirements:
+•	User registration.
+•	User login.
+•	Create journal entries.
+•	View journal entries.
+•	Update journal entries.
+•	Delete journal entries.
+•	Store all journal information.
+Application Architecture
+                USER
+                  |
+                  |
+             WEB BROWSER
+                  |
+                  |
+           FRONTEND APPLICATION
+                  |
+             React OR Angular
+                  |
+             HTTP REQUEST
+                  |
+                  v
+             EXPRESS.JS
+                  |
+                  |
+               NODE.JS
+                  |
+                  |
+              MONGODB
+                  |
+                  |
+             STORE DATA
+Working Procedure
+Step 1: Frontend
+The user opens the Journal Management System.
+React or Angular displays the login page and journal dashboard.
+Step 2: User interaction
+The user enters a journal title and description and clicks Save.
+Step 3: Backend request
+The frontend sends an HTTP POST request to the Express.js backend.
+Step 4: Server processing
+Node.js runs the backend application, and Express.js handles the request.
+Step 5: Database connection
+The backend communicates with MongoDB using Mongoose or the official MongoDB driver.
+Step 6: Data storage
+MongoDB stores the journal information.
+Step 7: Response
+The backend returns a response to the frontend.
+Step 8: Display
+React or Angular updates the screen to show the saved journal.
+9. Complete Full-Stack Project Setup
+We will create a basic Journal Management System using:
+•	React – Frontend.
+•	Node.js – Runtime.
+•	Express.js – Backend.
+•	MongoDB – Database.
+Angular can be used as an alternative frontend.
+Step 1: Create the main project folder
+mkdir JournalManagement
+cd JournalManagement
+Step 2: Create backend
+mkdir backend
+cd backend
+Initialize the project:
+npm init -y
+Install the required packages:
+npm install express mongoose cors dotenv
+Step 3: Create backend files
+backend/
+│
+├── server.js
+├── .env
+├── package.json
+└── node_modules/
+Step 4: Configure MongoDB
+In the .env file:
+PORT=3000
+MONGO_URI=YOUR_MONGODB_CONNECTION_STRING
+Never upload the real .env file to a public GitHub repository.
+Step 5: Create backend server
+In server.js:
+require('dotenv').config();
+
+const express = require('express');
+const mongoose = require('mongoose');
+const cors = require('cors');
+
+const app = express();
+
+app.use(cors());
+app.use(express.json());
+
+mongoose.connect(process.env.MONGO_URI)
+    .then(() => console.log("MongoDB Connected"))
+    .catch(err => console.log(err));
+
+app.get('/', (req, res) => {
+    res.send("Journal Backend Running");
+});
+
+app.listen(process.env.PORT || 3000, () => {
+    console.log("Server Started");
+});
+Step 6: Run backend
+node server.js
+Check:
+http://localhost:3000
+Expected output:
+Journal Backend Running
+Step 7: Create React frontend
+Open another terminal in the main project folder.
+npm create vite@latest frontend -- --template react
+Navigate:
+cd frontend
+Install packages:
+npm install
+Run:
+npm run dev
+Your frontend will run on the URL displayed in the terminal.
+Step 8: Connect frontend and backend
+In your React component, you can fetch backend data using:
+fetch('http://localhost:3000/')
+    .then(response => response.text())
+    .then(data => {
+        console.log(data);
+    });
+Open the browser developer console.
+Expected output:
+Journal Backend Running
+This confirms that the React frontend can communicate with the Express backend.
+The MongoDB connection must also be successful for database operations.
+10. Important Commands Reference
+Technology	Command	Purpose
+Node.js	node -v	Check Node version
+npm	npm -v	Check npm version
+Node.js	node app.js	Run JavaScript
+Express	npm install express	Install Express
+Express	node server.js	Start backend
+MongoDB	mongosh	Open MongoDB Shell
+React	npm create vite@latest	Create React project
+React	npm run dev	Start React
+Angular	npm install -g @angular/cli	Install Angular CLI
+Angular	ng version	Check Angular
+Angular	ng serve --open	Start Angular
+11. Common Installation Errors and Solutions
+Error	Solution
+npm is not recognized	Reinstall Node.js and check PATH
+Node is not recognized	Check Node.js installation
+ng is not recognized	Install Angular CLI globally
+Cannot find module	Run npm install in the project
+Port already in use	Stop the conflicting process or change port
+MongoDB connection failed	Check URI, credentials and network access
+React page not opening	Check Vite terminal URL
+Angular page not opening	Check ng serve output
+12. Final Comparison
+Feature	Node.js	Angular	Express.js	React	MongoDB
+Frontend	No	Yes	No	Yes	No
+Backend	Yes	No	Yes	No	No
+Database	No	No	No	No	Yes
+JavaScript	Yes	TypeScript	Yes	Yes	Query/document model
+Main purpose	Runtime	UI framework	Backend framework	UI library	Data storage
+Important: Angular and React are alternatives for frontend development. You normally choose one of them for a project, rather than installing both into the same frontend application.
+13. Official Documentation and Resources
+Use these official websites to learn more and download the software.
+1.	Node.js: https://nodejs.org/
+2.	Angular: https://angular.dev/
+3.	Express.js: https://expressjs.com/
+4.	React.js: https://react.dev/
+5.	MongoDB: https://www.mongodb.com/
+6.	VS Code: https://code.visualstudio.com/
+7.	npm: https://docs.npmjs.com/
+Conclusion
+Node.js, Angular, Express.js, React.js and MongoDB are important technologies used in modern web development.
+Node.js provides the runtime environment, Express.js handles backend operations, React or Angular builds the frontend, and MongoDB stores application data.
+By installing these technologies, understanding their working procedures, and practising with a Journal Management System, you can learn how to develop a complete full-stack web application from beginning to end.
+
